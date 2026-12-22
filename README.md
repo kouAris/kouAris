@@ -10,6 +10,8 @@ Portfolio: **[kouaris.github.io](https://kouaris.github.io)**
 | Project | What it is | Stack |
 |---|---|---|
 | [**Orbit**](https://github.com/kouAris/orbit) | A Windows desktop overlay that moves with your Spotify music: album art in orbit, synced lyrics, an interactive queue and animated wallpapers. | Electron, JavaScript, Python |
+| [**Drone Delivery Optimization**](https://github.com/kouAris/drone-delivery-optimization) | Plans routes for a fleet of delivery drones and compares exact solvers (MILP, Branch & Bound) with genetic, simulated annealing and memetic algorithms. | Python, PuLP, Streamlit |
+| [**FPL Team Prediction**](https://github.com/kouAris/fpl-team-prediction) | Predicts Fantasy Premier League points with machine learning and picks the best squad within the budget. | Python, scikit-learn, Streamlit |
 
 #### Team projects I contributed to
 
@@ -22,4 +24,4 @@ Portfolio: **[kouaris.github.io](https://kouaris.github.io)**
 
 #### Tools I use
 
-Python · JavaScript · TypeScript · React · Django · FastAPI · Electron · Git
+Python · JavaScript · TypeScript · React · Django · FastAPI · Electron · scikit-learn · Streamlit · Git
