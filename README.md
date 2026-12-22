@@ -19,6 +19,7 @@ Portfolio: **[kouaris.github.io](https://kouaris.github.io)**
 | Project | What it is | Stack |
 |---|---|---|
 | [**TradePilot**](https://github.com/arslenedjellouli/Trade-Pilot) | An AI workspace that turns product images and notes into multilingual, export-ready product sheets. | Django, React, Python |
+| [**AI Job Matching**](https://github.com/kouAris/ai-job-matching) | Matches Algerian job seekers with employers and compares greedy, genetic, A* and constraint programming approaches (Intro to AI course). | Python, OR-Tools |
 | [**Dlala**](https://github.com/arslenedjellouli/Software-Engineering-Project) | A full-stack marketplace with accounts, listings and forms (software engineering course project). | Django, React, TypeScript |
 | **Algerian Darija Addiction Assistant** *(private)* | A safety-aware conversational assistant in Algerian Darija for addiction prevention and support. | Python, RAG, FastAPI, PostgreSQL, Next.js |
 | **Security Awareness Page** *(private)* | A web page that teaches everyday security habits. | HTML, CSS, JavaScript |
