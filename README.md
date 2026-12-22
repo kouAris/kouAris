@@ -10,7 +10,6 @@ Portfolio: **[kouaris.github.io](https://kouaris.github.io)**
 | Project | What it is | Stack |
 |---|---|---|
 | [**Orbit**](https://github.com/kouAris/orbit) | A Windows desktop overlay that moves with your Spotify music: album art in orbit, synced lyrics, an interactive queue and animated wallpapers. | Electron, JavaScript, Python |
-| **WAI / وعي** *(private)* | A mobile-first web app for an addiction-support assistant, in English, French and Arabic, with an SOS button on every screen. | React, TypeScript, Vite, Tailwind |
 
 #### Team projects I contributed to
 
